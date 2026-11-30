@@ -1,0 +1,6 @@
+@CostingStudio_HostAddress = http://localhost:5119
+
+GET {{CostingStudio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
