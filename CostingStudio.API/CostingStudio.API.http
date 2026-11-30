@@ -1,0 +1,6 @@
+@CostingStudio.API_HostAddress = http://localhost:5057
+
+GET {{CostingStudio.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
