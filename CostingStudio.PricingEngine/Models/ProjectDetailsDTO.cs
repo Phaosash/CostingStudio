@@ -1,6 +1,7 @@
 ﻿namespace CostingStudio.PricingEngine.Models;
 
 public class ProjectDetailsDTO {
+    public Guid ProjectID { get; set; }
     public string ProjectName { get; set; } = string.Empty;
     public decimal PurchasePrice { get; set; }
     public decimal MaterialCost { get; set; }
@@ -9,5 +10,4 @@ public class ProjectDetailsDTO {
     public decimal LabourRate { get; set; }
     public decimal OverheadCost { get; set; }
     public decimal ProfitMargin { get; set; }
-    public decimal ProfitMarginValue { get; set; }
 }
