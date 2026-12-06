@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="Calculations/Calculations.csproj" Id="4b68bc69-11a2-4437-a1e1-520251699ddb" />
   <Project Path="CostingStudio.API/CostingStudio.API.csproj" />
-  <Project Path="CostingStudio.PricingEngine/CostingStudio.PricingEngine.csproj" />
+  <Project Path="CostingStudio.Managers/CostingStudio.Managers.csproj" Id="09a1823b-3882-4ace-a209-e732bb93d6bb" />
+  <Project Path="CostingStudio.Shared/CostingStudio.Shared.csproj" Id="eda86895-6580-4c48-9ad2-8bdfca659af3" />
 </Solution>
