@@ -3,23 +3,53 @@
 import { useState } from "react";
 
 export default function Home() {
-    const [projectName, setProjectName] = useState("");
+    const [value, setValue] = useState(50);
 
+    return (
+      <main>
+          <div className="center-container">
+              <h1> Costing Studio </h1>
+              <p> Project Preview - AUD </p>
 
-  return (
-      <div>
-        <title> Costing Studio </title>
-        <h4> Project Preview - AUD </h4>
+              <h3> Project Name </h3>
+              <input type="text" placeholder="Enter Project Name" className="input-field" />
 
-        <label htmlFor="ProjectName">Project Name:</label>
+              <h3> Project Expenses </h3>
+              <div className="expense-container">
+                  <div className="left-side">
+                      <label htmlFor="expense">Purchase Price ($)</label><br></br>
+                      <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" /><br></br><br></br>
 
-        <input
-            type="text"
-            id="ProjectName"
-            value={projectName}
-            onChange={(e) => setProjectName(e.target.value)}
-            placeholder="Please enter the project name..."
-        />
-      </div>
+                      <label htmlFor="expense">Transport ($)</label><br></br>
+                      <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" /><br></br><br></br>
+
+                      <label htmlFor="expense">Hourly Rate ($)</label><br></br>
+                      <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" />
+                  </div>
+                  <div className="right-side">
+                      <label htmlFor="expense">Materials ($)</label><br></br>
+                      <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" /><br></br><br></br>
+
+                      <label htmlFor="expense">Labour Hours</label><br></br>
+                      <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" /><br></br><br></br>
+
+                      <label htmlFor="expense">Overheads</label><br></br>
+                      <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" />
+                  </div>
+                </div>
+
+                <div className="slider-container">
+                    <h3> Desired Profit Margin: {value}</h3>
+                    <input
+                        type="range"
+                        min="1"
+                        max="100"
+                        step="1"
+                        value={value}
+                        onChange={(e) => setValue(e.target.value)}
+                    />
+                </div>
+          </div>
+      </main>
   );
 }
