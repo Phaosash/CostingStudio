@@ -40,11 +40,6 @@ body {
     flex: 1;
 }
 
-.slider-container span {
-    min-width: 35px;
-    text-align: right;
-}
-
 @media (max-width: 600px) {
     .expense-container {
         grid-template-columns: 1fr;

@@ -14,6 +14,7 @@ export default function Home() {
               <h3> Project Name </h3>
               <input type="text" placeholder="Enter Project Name" className="input-field" />
 
+              {/*   Expenses Section        */}
               <h3> Project Expenses </h3>
               <div className="expense-container">
                   <div className="left-side">
@@ -26,6 +27,7 @@ export default function Home() {
                       <label htmlFor="expense">Hourly Rate ($)</label><br></br>
                       <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" />
                   </div>
+
                   <div className="right-side">
                       <label htmlFor="expense">Materials ($)</label><br></br>
                       <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" /><br></br><br></br>
@@ -38,6 +40,7 @@ export default function Home() {
                   </div>
                 </div>
 
+                {/*     Profit section      */}
                 <div className="slider-container">
                     <h3> Desired Profit Margin: {value}</h3>
                     <input
@@ -46,8 +49,14 @@ export default function Home() {
                         max="100"
                         step="1"
                         value={value}
-                        onChange={(e) => setValue(e.target.value)}
+                        onChange={(e) => setValue(Number(e.target.value))}
                     />
+                </div>
+
+                {/*     Asking Price Section        */}
+                <div className="slider-container">
+                    <h3> Asking Price ($)</h3>
+                    <input type="number" id="expense" name="expense" className="input-field" step="0.01" min="0" />
                 </div>
           </div>
       </main>
