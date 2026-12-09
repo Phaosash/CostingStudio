@@ -1,5 +1,4 @@
-﻿
-using CostingStudio.Application.Abstractions;
+﻿using CostingStudio.Application.Abstractions;
 using CostingStudio.Infrastructure.Persistance;
 using CostingStudio.Infrastructure.Repositories;
 using Microsoft.EntityFrameworkCore;

@@ -18,7 +18,7 @@ public class CostCategoryService (ICostCategoryRepository repository){
             throw new ArgumentException("A category with this name already exists.");
         }
 
-        var category = new CostCategory(request.Name, request.Description);
+        var category = new CostCategory(request.Name, request.Description, false, 0);
 
         await _repository.AddAsync(category, cancellationToken);
         await _repository.SaveChangesAsync(cancellationToken);
