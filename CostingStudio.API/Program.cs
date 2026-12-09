@@ -1,14 +1,23 @@
+using CostingStudio.Application.Services;
+using CostingStudio.Infrastructure;
+using CostingStudio.Infrastructure.Persistance;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
 builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+
 builder.Services.AddOpenApi();
+
+builder.Services.AddInfrastructure(builder.Configuration);
+
+// Application services
+builder.Services.AddScoped<ICostingCalculator, CostingCalculator>();
+builder.Services.AddScoped<ICostingService, CostingService>();
+builder.Services.AddScoped<CostCategoryService>();
 
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();
@@ -16,8 +25,14 @@ if (app.Environment.IsDevelopment())
 
 app.UseHttpsRedirection();
 
-app.UseAuthorization();
-
 app.MapControllers();
+
+// Apply database migrations
+using (var scope = app.Services.CreateScope())
+{
+    var dbContext = scope.ServiceProvider.GetRequiredService<ProjectCostingDbContext>();
+
+    await dbContext.Database.MigrateAsync();
+}
 
 app.Run();

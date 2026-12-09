@@ -23,5 +23,7 @@
     </Project>
   </Folder>
   <Project Path="CostingStudio.API/CostingStudio.API.csproj" />
-  <Project Path="CostingStudio.PricingEngine/CostingStudio.PricingEngine.csproj" />
+  <Project Path="CostingStudio.Application/CostingStudio.Application.csproj" Id="f110a40a-dc4f-4f1b-84ce-1ce40c4a9a45" />
+  <Project Path="CostingStudio.Domain/CostingStudio.Domain.csproj" Id="e560e30d-a933-4477-8d41-ca493e1781a2" />
+  <Project Path="CostingStudio.Infrastructure/CostingStudio.Infrastructure.csproj" Id="b26858d9-18e8-41fa-8b6b-b458b754f4d0" />
 </Solution>
