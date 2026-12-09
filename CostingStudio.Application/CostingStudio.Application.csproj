@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\CostingStudio.Domain\CostingStudio.Domain.csproj" />
+  </ItemGroup>
+
 </Project>
